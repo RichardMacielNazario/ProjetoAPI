@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 860" width="1280" height="860" font-family="Arial, sans-serif">
+  <rect width="1280" height="860" fill="#ffffff"/>
+  <text x="24" y="34" font-size="20" font-weight="bold" fill="#222">DER - Banco de Dados Raizes do Nordeste</text>
+
+  <line x1="260" y1="140" x2="340" y2="140" stroke="#555" stroke-width="1.5"/>
+  <text x="268" y="132" font-size="11" fill="#222">1</text>
+  <text x="315" y="132" font-size="11" fill="#222">0..N</text>
+
+  <line x1="145" y1="220" x2="145" y2="300" stroke="#555" stroke-width="1.5"/>
+  <text x="152" y="242" font-size="11" fill="#222">1</text>
+  <text x="152" y="292" font-size="11" fill="#222">0..N</text>
+
+  <line x1="260" y1="380" x2="340" y2="380" stroke="#555" stroke-width="1.5"/>
+  <text x="268" y="372" font-size="11" fill="#222">0..N</text>
+  <text x="322" y="372" font-size="11" fill="#222">1</text>
+
+  <line x1="145" y1="455" x2="145" y2="540" stroke="#555" stroke-width="1.5"/>
+  <text x="152" y="476" font-size="11" fill="#222">1</text>
+  <text x="152" y="532" font-size="11" fill="#222">0..N</text>
+
+  <line x1="600" y1="170" x2="680" y2="170" stroke="#555" stroke-width="1.5"/>
+  <text x="610" y="162" font-size="11" fill="#222">1</text>
+  <text x="652" y="162" font-size="11" fill="#222">0..N</text>
+
+  <line x1="815" y1="370" x2="815" y2="440" stroke="#555" stroke-width="1.5"/>
+  <text x="822" y="390" font-size="11" fill="#222">1</text>
+  <text x="822" y="432" font-size="11" fill="#222">1..N</text>
+
+  <line x1="950" y1="210" x2="1010" y2="210" stroke="#555" stroke-width="1.5"/>
+  <text x="958" y="202" font-size="11" fill="#222">1</text>
+  <text x="984" y="202" font-size="11" fill="#222">0..N</text>
+
+  <line x1="470" y1="280" x2="470" y2="540" stroke="#555" stroke-width="1.5"/>
+  <text x="478" y="300" font-size="11" fill="#222">1</text>
+  <text x="478" y="532" font-size="11" fill="#222">0..N</text>
+
+  <line x1="950" y1="330" x2="1010" y2="460" stroke="#555" stroke-width="1.5"/>
+
+  <rect x="30" y="70" width="230" height="150" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="30" y="70" width="230" height="26" fill="#2d3748"/>
+  <text x="40" y="88" font-size="12" font-weight="bold" fill="#fff">unidades</text>
+  <text x="40" y="114" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="40" y="132" font-size="11" fill="#222">nome, codigo (UK)</text>
+  <text x="40" y="150" font-size="11" fill="#222">cidade, estado</text>
+  <text x="40" y="168" font-size="11" fill="#222">endereco, ativa</text>
+  <text x="40" y="186" font-size="11" fill="#222">criado_em</text>
+
+  <rect x="340" y="70" width="260" height="210" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="340" y="70" width="260" height="26" fill="#2d3748"/>
+  <text x="350" y="88" font-size="12" font-weight="bold" fill="#fff">usuarios</text>
+  <text x="350" y="114" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="350" y="132" font-size="11" fill="#222">nome, email (UK), telefone</text>
+  <text x="350" y="150" font-size="11" fill="#222">senha_hash, perfil</text>
+  <text x="350" y="168" font-size="11" fill="#1a5fb4">FK unidade_id -&gt; unidades.id</text>
+  <text x="350" y="186" font-size="11" fill="#222">consentimento_lgpd (+ data)</text>
+  <text x="350" y="204" font-size="11" fill="#222">consentimento_fidelidade (+ data)</text>
+  <text x="350" y="222" font-size="11" fill="#222">pontos_fidelidade, ativo</text>
+  <text x="350" y="240" font-size="11" fill="#222">criado_em</text>
+
+  <rect x="30" y="300" width="230" height="155" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="30" y="300" width="230" height="26" fill="#2d3748"/>
+  <text x="40" y="318" font-size="12" font-weight="bold" fill="#fff">estoque</text>
+  <text x="40" y="344" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="40" y="362" font-size="11" fill="#1a5fb4">FK unidade_id -&gt; unidades.id</text>
+  <text x="40" y="380" font-size="11" fill="#1a5fb4">FK produto_id -&gt; produtos.id</text>
+  <text x="40" y="398" font-size="11" fill="#222">UK (unidade_id, produto_id)</text>
+  <text x="40" y="416" font-size="11" fill="#222">quantidade (&gt;=0), preco_local</text>
+  <text x="40" y="434" font-size="11" fill="#222">disponivel, atualizado_em</text>
+
+  <rect x="340" y="320" width="240" height="135" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="340" y="320" width="240" height="26" fill="#2d3748"/>
+  <text x="350" y="338" font-size="12" font-weight="bold" fill="#fff">produtos</text>
+  <text x="350" y="364" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="350" y="382" font-size="11" fill="#222">nome, descricao</text>
+  <text x="350" y="400" font-size="11" fill="#222">categoria, preco_base</text>
+  <text x="350" y="418" font-size="11" fill="#222">ativo, criado_em</text>
+
+  <rect x="680" y="70" width="270" height="300" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="680" y="70" width="270" height="26" fill="#9c4221"/>
+  <text x="690" y="88" font-size="12" font-weight="bold" fill="#fff">pedidos</text>
+  <text x="690" y="114" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="690" y="132" font-size="11" fill="#222">codigo (UK)</text>
+  <text x="690" y="150" font-size="11" fill="#1a5fb4">FK cliente_id -&gt; usuarios.id</text>
+  <text x="690" y="168" font-size="11" fill="#1a5fb4">FK unidade_id -&gt; unidades.id</text>
+  <text x="690" y="186" font-size="11" font-weight="bold" fill="#222">canal_pedido (APP|TOTEM|BALCAO|PICKUP|WEB)</text>
+  <text x="690" y="204" font-size="11" fill="#222">status</text>
+  <text x="690" y="222" font-size="11" fill="#222">subtotal, desconto, valor_total</text>
+  <text x="690" y="240" font-size="11" fill="#222">codigo_promocao</text>
+  <text x="690" y="258" font-size="11" fill="#222">observacoes</text>
+  <text x="690" y="276" font-size="11" fill="#222">criado_em, atualizado_em</text>
+
+  <rect x="1010" y="70" width="240" height="230" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="1010" y="70" width="240" height="26" fill="#9c4221"/>
+  <text x="1020" y="88" font-size="12" font-weight="bold" fill="#fff">pagamentos</text>
+  <text x="1020" y="114" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="1020" y="132" font-size="11" fill="#1a5fb4">FK pedido_id -&gt; pedidos.id</text>
+  <text x="1020" y="150" font-size="11" fill="#222">metodo, valor, status</text>
+  <text x="1020" y="168" font-size="11" fill="#222">codigo_externo</text>
+  <text x="1020" y="186" font-size="11" fill="#222">mensagem</text>
+  <text x="1020" y="204" font-size="11" fill="#222">payload_envio</text>
+  <text x="1020" y="222" font-size="11" fill="#222">payload_retorno</text>
+  <text x="1020" y="240" font-size="11" fill="#222">criado_em</text>
+
+  <rect x="680" y="440" width="270" height="165" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="680" y="440" width="270" height="26" fill="#2d3748"/>
+  <text x="690" y="458" font-size="12" font-weight="bold" fill="#fff">itens_pedido</text>
+  <text x="690" y="484" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="690" y="502" font-size="11" fill="#1a5fb4">FK pedido_id -&gt; pedidos.id</text>
+  <text x="690" y="520" font-size="11" fill="#1a5fb4">FK produto_id -&gt; produtos.id</text>
+  <text x="690" y="538" font-size="11" fill="#222">nome_produto, quantidade</text>
+  <text x="690" y="556" font-size="11" fill="#222">preco_unitario, subtotal</text>
+
+  <rect x="30" y="540" width="250" height="190" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="30" y="540" width="250" height="26" fill="#2d3748"/>
+  <text x="40" y="558" font-size="12" font-weight="bold" fill="#fff">movimentacoes_estoque</text>
+  <text x="40" y="584" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="40" y="602" font-size="11" fill="#1a5fb4">FK unidade_id, produto_id, usuario_id</text>
+  <text x="40" y="620" font-size="11" fill="#222">tipo (ENTRADA|SAIDA), quantidade</text>
+  <text x="40" y="638" font-size="11" fill="#222">saldo_anterior, saldo_posterior</text>
+  <text x="40" y="656" font-size="11" fill="#222">motivo, pedido_id, criado_em</text>
+
+  <rect x="340" y="540" width="260" height="170" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="340" y="540" width="260" height="26" fill="#2d3748"/>
+  <text x="350" y="558" font-size="12" font-weight="bold" fill="#fff">audit_logs</text>
+  <text x="350" y="584" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="350" y="602" font-size="11" fill="#1a5fb4">FK usuario_id -&gt; usuarios.id</text>
+  <text x="350" y="620" font-size="11" fill="#222">perfil, acao</text>
+  <text x="350" y="638" font-size="11" fill="#222">entidade, entidade_id</text>
+  <text x="350" y="656" font-size="11" fill="#222">detalhes, criado_em</text>
+
+  <rect x="1010" y="380" width="240" height="175" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="1010" y="380" width="240" height="26" fill="#2d3748"/>
+  <text x="1020" y="398" font-size="12" font-weight="bold" fill="#fff">movimentacoes_fidelidade</text>
+  <text x="1020" y="424" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="1020" y="442" font-size="11" fill="#1a5fb4">FK usuario_id -&gt; usuarios.id</text>
+  <text x="1020" y="460" font-size="11" fill="#1a5fb4">FK pedido_id -&gt; pedidos.id</text>
+  <text x="1020" y="478" font-size="11" fill="#222">tipo (ACUMULO|RESGATE), pontos</text>
+  <text x="1020" y="496" font-size="11" fill="#222">saldo_posterior, descricao</text>
+
+  <rect x="1010" y="590" width="240" height="165" fill="#fafafa" stroke="#333" stroke-width="1.2"/>
+  <rect x="1010" y="590" width="240" height="26" fill="#2d3748"/>
+  <text x="1020" y="608" font-size="12" font-weight="bold" fill="#fff">promocoes</text>
+  <text x="1020" y="634" font-size="11" font-weight="bold" fill="#9c4221">PK id</text>
+  <text x="1020" y="652" font-size="11" fill="#222">codigo (UK), descricao</text>
+  <text x="1020" y="670" font-size="11" fill="#222">tipo_desconto, valor_desconto</text>
+  <text x="1020" y="688" font-size="11" fill="#222">valor_minimo, canal_permitido</text>
+  <text x="1020" y="706" font-size="11" fill="#222">ativa</text>
+
+  <text x="30" y="810" font-size="12" fill="#444">Observacoes: PRAGMA foreign_keys = ON ativo; estoque separado por unidade; tabela de pagamentos desacoplada de pedidos (1:N).</text>
+</svg>
